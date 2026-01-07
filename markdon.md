@@ -31,6 +31,7 @@
 - [Imagenes](#imagenes)
 
 ### 4. Tablas 
+- [Tabla](#tabla)
 
 
 
@@ -90,3 +91,79 @@
 
 - [x] Tarea completada
 - [ ] Tarea pendiente
+
+
+---
+
+## Enlaces
+### Basicos
+- [UML](https://www.planttext.com/)
+
+### Con tooltip
+- [UML2](https://www.planttext.com/ "Trabajo de uml")
+
+### De referencia
+- Este es un [enlace de referencia][1]
+
+    [1]:https://www.planttext.com/ 
+
+#Enlaces automaticos
+    <https://www.planttext.com/>
+
+### mailto
+[Contáctame](mailto:correo@gmail.com)
+
+---
+
+### Imagenes
+
+![Texto xd](halo.jpeg "Hola")
+
+
+### Imagenes como enlaces
+
+[![logo](chickenkatsu.jpeg)](https://www.planttext.com/ )
+
+
+
+### Imagenes de referencia
+![Logo][logo]
+
+[logo]: https://www.dreamstime.com/photos-images/nintendo-nes.html
+
+
+---
+
+## Tabla
+
+
+| Izquierda | Centro | Derecha |
+|:----------|:------:| --------:|
+| hola | buenas | xdadjjes | 
+
+\* No item
+\# No encabezado
+\[No enlace]
+
+
+<!--- adawdwdaw -->
+
+> [!Nota]
+> Información
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
