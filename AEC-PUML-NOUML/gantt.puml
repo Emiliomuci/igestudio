@@ -1,0 +1,53 @@
+@startgantt
+title Desarrollo videojuego FPS
+printscale daily
+Project starts 2025-11-01
+
+
+-- Fase 1: Preproducción --
+[Concepto y diseño] lasts 10 days
+[Prototipado] lasts 15 days and starts at [Concepto y diseño]'s end
+[Planificación del proyecto] lasts 10 days and starts at [Concepto y diseño]'s end
+[Planificación del proyecto] is colored in LightGreen
+[Planificación del proyecto] is 5% completed
+[Desarrollo del guion] lasts 20 days and starts at [Prototipado]'s end
+[Finalización del diseño] happens at [Desarrollo del guion]'s end
+
+-- Fase 2: Producción --
+[Modelado de personajes] lasts 25 days and starts at [Finalización del diseño]'s end
+[Animaciones y rigging] lasts 20 days and starts at [Modelado de personajes]'s end
+[Diseño de niveles] lasts 30 days and starts at [Finalización del diseño]'s end
+[Programación de gameplay] lasts 40 days and starts at [Prototipado]'s end
+[Programación de IA] lasts 30 days and starts at [Programación de gameplay]'s end
+[Implementación de sonido] lasts 20 days and starts at [Programación de gameplay]'s end
+[Testeo interno] lasts 15 days and starts at [Programación de IA]'s end
+
+[Modelado de personajes] is colored in LightBlue
+[Animaciones y rigging] is colored in LightBlue
+[Diseño de niveles] is colored in LightYellow
+[Programación de gameplay] is colored in LightCoral
+[Programación de IA] is colored in LightCoral
+[Implementación de sonido] is colored in LightPink
+[Testeo interno] is colored in LightGray
+
+[Modelado de personajes] is 10% completed
+[Programación de gameplay] is 20% completed
+[Testeo interno] is 0% completed
+
+-- Fase 3: Postproducción --
+[Optimización y bugfixing] lasts 15 days and starts at [Testeo interno]'s end
+[Pruebas beta externas] lasts 20 days and starts at [Optimización y bugfixing]'s end
+[Marketing y lanzamiento] lasts 15 days and starts at [Pruebas beta externas]'s end
+
+[Optimización y bugfixing] is colored in LightGreen
+[Pruebas beta externas] is colored in LightSkyBlue
+[Marketing y lanzamiento] is colored in LightGoldenRodYellow
+
+[Optimización y bugfixing] is 0% completed
+
+-- Hitos --
+[Milestone 1: Prototipo] happens at [Prototipado]'s end
+[Milestone 2: Beta] happens at [Pruebas beta externas]'s end
+[Milestone 3: v1.0] happens at [Marketing y lanzamiento]'s end
+
+@endgantt

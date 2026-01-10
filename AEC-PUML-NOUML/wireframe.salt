@@ -1,0 +1,39 @@
+@startsalt
+title Menú Principal - FPS
+
+' ---------------- Tabs ----------------
+tabs {
+    tab "Inicio" as tabHome
+    tab "Configuración" as tabSettings
+    tab "Inventario" as tabInventory
+    tab "Estadísticas" as tabStats
+    tab "Multijugador" as tabMultiplayer
+}
+
+' ---------------- Layout principal ----------------
+section "Panel Principal" {
+    button "Jugar" as btnPlay
+    button "Continuar partida" as btnContinue
+    button "Ajustes" as btnSettingsBtn
+    button "Salir" as btnExit
+    button "Noticias" as btnNews
+}
+
+' ---------------- Tabla de estadísticas ----------------
+section "Tabla de Estadísticas" {
+    table "Estadísticas de Jugadores" as statsTable {
+        | Jugador | Nivel | Puntuación | K/D | Horas Jugadas |
+        | Player1 | 10    | 2500       | 2.5 | 12h           |
+        | Player2 | 8     | 1800       | 1.8 | 9h            |
+        | Player3 | 12    | 3000       | 3.0 | 15h           |
+    }
+}
+
+' ---------------- Elementos extras ----------------
+section "Extras" {
+    button "Eventos Semanales" as btnEvents
+    button "Tienda de Skins" as btnShop
+    button "Pases de Batalla" as btnPass
+}
+
+@endstartsalt

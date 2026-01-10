@@ -1,0 +1,76 @@
+
+
+
+{
+  "Weapon": {
+    "id": 2341,
+    "name": "Nailgun",
+    "dateCreated": "2024-06-10",
+    "state": "Active",
+    "type": "Ranged",
+    "damage": 35,
+    "range": 50,
+    "ammoType": "Nails",
+    "fireRate": 0.2,
+    "specialEffects": ["Piercing","Rapid Fire"],
+    "metadata": {"author":"Emilio Muciño","version":"1.0.0","language":"ES","environment":"Development"},
+    "actions":[
+      {"methodName":"shoot","affectsClass":"Character","parameters":["targetCharacter","ammoCount"]},
+      {"methodName":"reload","affectsClass":"Weapon","parameters":["ammoType","quantity"]}
+    ]
+  },
+  
+  "Character": {
+    "id": 1001,
+    "name": "Player1",
+    "dateCreated": "2024-06-01",
+    "state": "Alive",
+    "health": 100,
+    "armor": 50,
+    "inventory": ["Weapon","Medkit","Grenade"],
+    "position":{"x":0,"y":0,"z":0},
+    "metadata":{"author":"Emilio Muciño","version":"1.0.0","language":"ES","environment":"Development"},
+    "actions":[
+      {"methodName":"move","affectsClass":"Character","parameters":["direction","speed"]},
+      {"methodName":"attack","affectsClass":"Weapon","parameters":["targetCharacter"]},
+      {"methodName":"pickupItem","affectsClass":"Character","parameters":["itemObject"]}
+    ]
+  },
+  
+  "Level": {
+    "id": 501,
+    "name": "Urban Warfare",
+    "dateCreated": "2024-05-20",
+    "state": "In Development",
+    "size":{"width":2000,"length":2000,"height":500},
+    "environmentType":"City",
+    "enemies":[{"type":"Soldier","count":20},{"type":"Drone","count":5}],
+    "items":["Medkit","AmmoBox","Weapon"],
+    "metadata":{"author":"Emilio Muciño","version":"1.0.0","language":"ES","environment":"Development"},
+    "actions":[
+      {"methodName":"spawnEnemy","affectsClass":"Level","parameters":["enemyType","position","quantity"]},
+      {"methodName":"placeItem","affectsClass":"Level","parameters":["itemType","position"]}
+    ]
+  },
+  
+  "GameSystem": {
+    "id": 9001,
+    "name": "FPS Engine",
+    "dateCreated": "2024-04-01",
+    "state": "Active",
+    "version": "1.0.0",
+    "supportedPlatforms": ["PC","Console"],
+    "settings":{"difficulty":"Normal","maxPlayers":16,"allowCheats":false},
+    "levels":["Level"],
+    "characters":["Character"],
+    "weapons":["Weapon"],
+    "metadata":{"author":"Emilio Muciño","language":"ES","environment":"Development"},
+    "actions":[
+      {"methodName":"startGame","affectsClass":"GameSystem","parameters":["levelId","playerList"]},
+      {"methodName":"endGame","affectsClass":"GameSystem","parameters":["resultsSummary"]},
+      {"methodName":"saveProgress","affectsClass":"GameSystem","parameters":["playerId","levelId","stats"]}
+    ]
+  }
+}
+
+

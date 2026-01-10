@@ -1,0 +1,101 @@
+@startmindmap
+<style> 
+mindmapDiagram {
+    .h1*{
+        BackgroundColor: LightBlue;
+        FontColor: DarkBlue;
+        FontSize: 24;
+        FontStyle: Bold;
+    }
+    .h2*{
+        BackgroundColor: LightGreen;
+        FontColor: DarkGreen;
+        FontSize: 20;
+        FontStyle: italic;
+    }
+    .h3*{
+        BackgroundColor: LightYellow;
+        FontColor: DarkOrange;
+        FontSize: 16;
+        FontStyle: normal;
+    }
+    .h4*{
+        BackgroundColor: LightGray;
+        FontColor: Black;
+        FontSize: 14;
+        FontStyle: normal;
+    }
+    .h5*{
+        BackgroundColor: White;
+        FontColor: Gray;
+        FontSize: 12;
+        FontStyle: normal;
+    }
+}
+</style>
+
+* 🎮 FPS Shooter <<h1>>
+
+** 🔫 Gameplay <<h2>>
+*** 🎯 Mecánicas básicas <<h3>>
+**** Disparo
+**** Recarga
+**** Apuntar
+*** 🧠 IA enemiga <<h3>>
+**** Patrullaje
+**** Cobertura
+**** Dificultad dinámica
+*** 🕹️ Modos de juego <<h3>>
+**** Campaña
+**** Multijugador
+**** Cooperativo
+
+** 🎨 Arte y Diseño <<h2>>
+*** 🧍 Personajes <<h3>>
+**** Modelado 3D
+**** Animaciones
+*** 🌍 Escenarios <<h3>>
+**** Mapas urbanos
+**** Zonas abiertas
+*** 💥 Efectos visuales <<h3>>
+**** Explosiones
+**** Partículas
+**** Iluminación
+
+-- ⚙️ Tecnología <<h2>>
+--- 🖥️ Motor gráfico <<h3>>
+---- Unreal Engine
+---- Optimización
+---  🌐 Servidores <<h3>>
+---- Matchmaking
+---- Latencia
+---- Escalabilidad
+---  🔐 Seguridad <<h3>>
+---  Anti-cheat
+---- Protección de datos
+
+-- 👥 Equipo Humano <<h2>>
+---  👨‍💻 Programadores <<h3>>
+---- Gameplay
+---- Red
+---- IA
+---  🎨 Artistas <<h3>>
+---- 3D
+---- UI/UX
+---  🎧 Sonido <<h3>>
+---- Efectos
+---- Música
+---- Ambientación
+
+-- 💰 Monetización <<h2>>
+--- 🛒 Microtransacciones <<h3>>
+---- Skins
+---- Pases de batalla
+--- 📦 Contenido descargable <<h3>>
+---- Mapas
+---- Misiones
+--- 📈 Retención <<h3>>
+---- Eventos
+---- Temporadas
+
+@endmindmap
