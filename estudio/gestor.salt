@@ -1,0 +1,51 @@
+@startsalt
+title Gestor de tareas
+
+{
+{\* <b>Mis tareas</b>}
+.
+{
+Buscar... | " " | [🔍]
+}
+.
+{/Todas | Pendientes | Completadas | Impprtantes}
+.
+---
+.
+<b>Hoy - 27 Oct 2025</b>
+.
+
+{SI
+[X] Reunion de Equipo
+[ ] Completar informe
+[X] Code review del PR #234
+[ ] Actualizar documentación
+[ ] Preparar presentación cliente
+.
+
+---
+.
+<b>Mañana- 28 Oct 2025</b>
+.
+[ ] Deploy a producción
+[ ] Testing de la nueva feature
+[ ] Reunión con stakeholders
+}
+.
+
+---
+
+.
+{
+
+[ Nueva Tarea ] | Categoría: ^Trabajo^ | [+ Agregar]
+
+
+
+
+}
+
+}
+
+
+@endsalt

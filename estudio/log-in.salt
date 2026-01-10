@@ -1,0 +1,36 @@
+@startsalt
+{+
+
+<b><size:16>Iniciar sesión </size></b>
+.
+
+{
+Usuario: | ""
+.
+Contraseña | "/*/*/*/*/*"
+}
+.
+
+^Recordarme en este dispositivo^
+.
+{
+
+[Iniciar sesión] | [Cancelar]
+
+
+}
+
+
+.
+---
+
+.
+
+¿Olvidaste tu contraseña? | <u>Recuperar</u>
+
+}
+
+
+
+
+@endsalt

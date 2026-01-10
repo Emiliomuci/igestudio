@@ -1,0 +1,55 @@
+@startgantt
+title Goiko mensual
+printscale daily
+Project starts 2026-01-24
+
+
+-- Fase 1: Planificación --
+[hablar] lasts 2 days
+[hablar] is colored in #green
+[hablar] is 5% completed
+[decidir] lasts 2 days and starts at [hablar]'s end
+[hecho] happens at [decidir]'s end
+
+
+
+-- Fase 2: Planificación --
+[comida] lasts 1 day and starts at [hecho]'s end
+[comida2] lasts 5 days and starts at [comida]'s end
+[Plan] is colored in #red
+[Plan] is 50% completed
+
+
+-- Fase 3: Modelado --
+[dibujo] lasts 5 days and starts at [Plan]'s end
+[dibujo2] lasts 10 days and starts at [dibujo]'s end
+[dibujo2] is colored in #purple
+[dibujo2] is 80% completed
+
+
+
+
+-- Fase 4: Construcción --
+
+[ir] lasts 1 day and starts at [dibujo2]'s end
+[ir] is colored in #green
+[ir] is 100# completed
+[ir] happens at [dibujo2]'s end
+
+
+
+
+
+-- Fase 5: Despliegue --
+[Ordenar] lasts 1 day and starts at [ir]'s end
+[Comer] lasts 1 day and starts at [Ordenar]'s end
+[Pagar] lasts 1 day
+[Pagar] is colored in #red
+[Pagar] is 100% completed
+[Pagar] happens at [Comer]'s end
+
+
+
+
+
+@endgantt
