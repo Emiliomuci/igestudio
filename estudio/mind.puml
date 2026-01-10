@@ -1,0 +1,41 @@
+@startmindmap
+title Mochi Line
+
+<style> 
+mindmapDiagram {
+
+.h1*{
+BackgroundColor: red;
+FontColor: white;
+FontSize: italic ;
+}
+
+.h2 {
+BackgroundColor: purple;
+FontColor: white;
+}
+
+}
+
+</style> 
+
+
+
+* Mochi life
+
+++ Hechos por mi  <<h1>>
++++ Experiencia nula
+++++ Cualuier sabor
++++ Con Experiencia
+++++ Chocolate
++++++ Lindor
++++++ Kinder 
+
+
+
+--  Hechos por un restaurante <<h2>>
+
+--- Hokkaido
+---- Chcolate
+---- Fresa
+---- Vainilla

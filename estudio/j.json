@@ -1,0 +1,58 @@
+@startjson
+<style>
+.h1 {
+  BackgroundColor: red;
+  FontColor: white;
+  FontStyle: bold;
+  
+  
+  
+}
+
+
+
+</style>
+
+#highlight "Goiko"
+
+#highlight "Calidad"/"Regreso"/"Podría"/"Posible retorno"/"Que pasa si no"/ "No retorno"<<h1>>
+
+
+
+
+
+{
+  "Restaurante Name" : "Goiko",
+  "Hamburguesas": ["Kevin Bacon", "Smashs s mash"],
+  "Localización": "Cerca de ayuntamiento",   
+  "Calidad":{
+    "Rico": true,
+    "Caro": true,
+    "Calidad 100%": false,
+    "Regreso":{
+      "Depende de": ["Gusta a la novia", "No gusta a la novia"],
+      "Tamboen de": {
+        "Estilo": "No americano",
+        "Moderno": false,
+        "Escala": "100",
+        "LLeno de gente": "No mucho"
+        
+      },
+      "Pelos en comida?": "Nunca ha pasado",
+      "Podría": {
+       "Posibilidad": "Existente",
+       "Daño a reputación": "Grave",
+       "Posible retorno": {
+         "Solo si": "La novia quiere ir",
+         "Que pasa si no": {
+           
+           "No retorno": "No retorno"
+         }
+         
+       }
+      }
+      }
+      
+    }
+  }
+  
